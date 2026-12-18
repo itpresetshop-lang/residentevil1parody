@@ -2,6 +2,8 @@
 
 A concept demo of an unofficial parody of the first **Resident Evil** on the original PlayStation. Explore the mansion as Julia, solve puzzles, and meet fan-favorite characters in unexpected situations.
 
+**[Играть в браузере](https://itpresetshop-lang.github.io/residentevil1parody/)** · **[Play in browser](https://itpresetshop-lang.github.io/residentevil1parody/)**
+
 ## Download for Windows x64
 
 **[Get the latest release](https://github.com/itpresetshop-lang/residentevil1parody/releases/latest)**
