@@ -16,4 +16,4 @@ Press **Alt + Enter** to switch between a resizable window and borderless fullsc
 
 ## Languages
 
-English, Russian, Spanish, German, Kyrgyz, Simplified Chinese, Hindi, and French.
+English, Russian, Spanish, German, Kyrgyz, Simplified Chinese, Hindi, French, Arabic, Bengali, Portuguese (Brazil), and Turkish.
