@@ -31,3 +31,7 @@ The Interpol exterior uses a trimmed, filtered excerpt of [Summer rain on quiet 
 The wet footprints use three trimmed, filtered and level-adjusted excerpts of [squishy oobleck goo](https://freesound.org/people/AlaskaRobotics/sounds/221089/) by AlaskaRobotics (CC0).
 
 Julia's sip uses a trimmed excerpt of [gulps.wav](https://freesound.org/people/SGAK/sounds/87565/) by SGAK. Trevor's two gulps use separate takes from [Swallow male](https://freesound.org/people/Stasser/sounds/679737/) by Stasser. Both recordings are CC0.
+
+The save room chest uses a trimmed recording of [door creak 1.wav by soundofsong](https://freesound.org/people/soundofsong/sounds/647646/) (CC0).
+
+Manual saves use a trimmed recording of a Royal Quiet De Luxe, [Typing on a typewriter](https://freesound.org/people/videog/sounds/240839/) by videog (CC0). The fragile crate uses a trimmed [Wooden Door breaks](https://freesound.org/people/Saladsounds/sounds/723974/) by Saladsounds (CC0).
