@@ -26,6 +26,8 @@ The opening hall door closes use edited takes from [Door open, door close](https
 
 The interrogation rain combines [Rain_Hitting_Window_9](https://freesound.org/people/SignatureSoundsOrg/sounds/869851/) by SignatureSoundsOrg and [Empty Office Space Room Tone with Aircon SFX](https://freesound.org/people/Soup_UnderScore/sounds/708021/) by Soup_UnderScore. Both recordings are CC0.
 
-The wet footprints use three trimmed, equalized and level-adjusted excerpts of [Mud Squelch Footsteps.wav](https://freesound.org/people/Motion_S/sounds/221762/) by Motion_S, licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/).
+The Interpol exterior uses a trimmed, filtered excerpt of [Summer rain on quiet city street](https://freesound.org/people/tarasyoung/sounds/399685/) by tarasyoung (CC0).
+
+The wet footprints use three trimmed, filtered and level-adjusted excerpts of [squishy oobleck goo](https://freesound.org/people/AlaskaRobotics/sounds/221089/) by AlaskaRobotics (CC0).
 
 Julia's sip uses a trimmed excerpt of [gulps.wav](https://freesound.org/people/SGAK/sounds/87565/) by SGAK. Trevor's two gulps use separate takes from [Swallow male](https://freesound.org/people/Stasser/sounds/679737/) by Stasser. Both recordings are CC0.
