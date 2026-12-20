@@ -24,7 +24,7 @@ The Domino locks use an edited recording of `lock_open_01.ogg` from [100 CC0 met
 
 The opening hall door closes use edited takes from [Door open, door close](https://opengameart.org/content/door-open-door-close) by Iwan Gabovitch (CC0).
 
-The interrogation rain combines [Rain_Hitting_Window_9](https://freesound.org/people/SignatureSoundsOrg/sounds/869851/) by SignatureSoundsOrg and [Empty Office Space Room Tone with Aircon SFX](https://freesound.org/people/Soup_UnderScore/sounds/708021/) by Soup_UnderScore. Both recordings are CC0.
+The interrogation rain and its mono gallery mix combine [Rain_Hitting_Window_9](https://freesound.org/people/SignatureSoundsOrg/sounds/869851/) by SignatureSoundsOrg and [Empty Office Space Room Tone with Aircon SFX](https://freesound.org/people/Soup_UnderScore/sounds/708021/) by Soup_UnderScore. Both recordings are CC0.
 
 The Interpol exterior uses a trimmed, filtered excerpt of [Summer rain on quiet city street](https://freesound.org/people/tarasyoung/sounds/399685/) by tarasyoung (CC0).
 
