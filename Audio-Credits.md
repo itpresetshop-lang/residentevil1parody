@@ -35,3 +35,11 @@ Julia's sip uses a trimmed excerpt of [gulps.wav](https://freesound.org/people/S
 The save room chest uses a trimmed recording of [door creak 1.wav by soundofsong](https://freesound.org/people/soundofsong/sounds/647646/) (CC0).
 
 Manual saves use a trimmed recording of a Royal Quiet De Luxe, [Typing on a typewriter](https://freesound.org/people/videog/sounds/240839/) by videog (CC0). The fragile crate uses a trimmed [Wooden Door breaks](https://freesound.org/people/Saladsounds/sounds/723974/) by Saladsounds (CC0).
+
+The ventilation unit uses a filtered loop of [Empty Office Space Room Tone with Aircon SFX](https://freesound.org/people/Soup_UnderScore/sounds/708021/) by Soup_UnderScore (CC0). The vines hiss with a filtered mix of the fountain and effervescent tablet recordings credited above.
+
+The locked handle and mechanical catch use edited takes of [Locked Door Handle Rattle](https://freesound.org/people/jcdecha/sounds/235473/) by jcdecha (CC0).
+
+The ventilation switches combine filtered excerpts of [Light Switch On Off](https://freesound.org/people/qubodup/sounds/183994/) by qubodup and [Light Switch (on / off)](https://freesound.org/people/Breviceps/sounds/457037/) by Breviceps (both CC0).
+
+The buffalo relief cue uses a solo violin C5 (Arco Vib, forte) from [VSCO 2 Community Edition](https://github.com/sgossner/VSCO-2-CE), recorded by Sam Gossner and Simon Dalzell (CC0). Edited for a single crescendo and short room tail.
