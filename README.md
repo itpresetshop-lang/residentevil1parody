@@ -1,8 +1,12 @@
 # This Is Not Resident 1: And Not Parody
 
-A concept demo of an unofficial parody of the first **Resident Evil** on the original PlayStation. Explore the mansion as Julia, solve puzzles, and meet fan-favorite characters in unexpected situations.
+A demo of an unofficial parody of the first **Resident Evil** on the original PlayStation. Explore the mansion as Julia, solve puzzles, and meet fan-favorite characters in unexpected situations.
 
 **[Играть в браузере](https://itpresetshop-lang.github.io/residentevil1parody/)** · **[Play in browser](https://itpresetshop-lang.github.io/residentevil1parody/)**
+
+## Android
+
+**[Скачать в Google Play](https://play.google.com/store/apps/details?id=com.nstgames.mansiondemo)** · **[Get it on Google Play](https://play.google.com/store/apps/details?id=com.nstgames.mansiondemo)**
 
 ## Download for Windows x64
 
